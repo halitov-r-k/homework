@@ -10,3 +10,5 @@
 5. вмержить ветки в main;
 6. cоздать pull requests,
 7. добавить ревьювера 'edwardsemisotov@gmail.com'.
+## Этап
+Создание branch2
